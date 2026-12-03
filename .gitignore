@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+demo/*.mp4
+demo/*.raw
+demo/frames/
+tmp/
+*.log

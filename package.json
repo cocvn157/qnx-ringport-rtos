@@ -1,0 +1,37 @@
+{
+  "name": "qnx-ringport-rtos",
+  "version": "1.0.0",
+  "description": "QNX Neutrino 8.0 POSIX Zero-Copy Lock-Free SPSC Ring Buffer & Shared-Memory Port (shm_open + mmap64 + C11 stdatomic + posix_typed_mem_open + 64B cache-line padding), deterministic host cache-line simulator, CLI verifier, and 5-module porting codelab",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luu Quoc Trung (@cocvn157)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cocvn157/qnx-ringport-rtos.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cli": "node --experimental-strip-types shared/cli.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
